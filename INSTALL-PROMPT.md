@@ -13,5 +13,7 @@ Do not require me to name the skill or use a slash command. If I say something v
 
 For Codex, use its actual supported skill location and verify the skill is available in a representative fresh session, with one relevant and one unrelated task plus a missing dependency fallback. For Dot, discover its current supported cloud/personal skill editor/catalog or connected-device skill access. If actual persistent setup is unavailable, report that fact and keep a portable prompt to use; don't claim local files automatically become cloud skills. Load only relevant skills and use trusted sources. Existing settings and permissions stay intact.
 
+For requests to share all skills, inventory all authorized catalogs, deduplicate and report exclusions; split large inventories into indexed bounded bundles. For updates, compare the prior verified manifest, incoming and local hashes, skip identical files, preserve local customizations and reconcile conflicts. Store import receipts, do not implicitly delete or overwrite, and preserve my own settings and permissions.
+
 Run the repository's local Python tests and the host's skill validator if available, report actual results, and don't confuse a valid package with verified recipient installation. Help me use it moving forward without unrelated changes. No background account actions or automatic publishing.
 ```

@@ -46,3 +46,7 @@ Lexical ranking is only a candidate signal, not semantic completeness. Use nativ
 Open knowledge, careful evidence, and respect for privacy and creator rights help people learn together. Contributions and improvements are welcome.
 
 MIT license for this project's original code and documents. Third-party linked skills/tools retain their own terms.
+
+## All skills and updates
+
+Share an explicitly scoped complete inventory in bounded bundles. Share updates using the prior delivered manifest and per-file hashes. Recipients compare against their existing skills, skip identical files, stage updates, preserve customizations and reconcile conflicts. No sender-side permissions or automatic publishing are transferred.

@@ -26,6 +26,11 @@ class ShareSkillsTests(unittest.TestCase):
         manifest=json.loads((out/"SHA256SUMS.json").read_text())
         with zipfile.ZipFile(out/"portable-skills.zip") as z:self.assertTrue(all(hashlib.sha256(z.read(n)).hexdigest()==h for n,h in manifest.items()))
         prompt=(out/"PASTE-INTO-RECIPIENT.md").read_text();self.assertIn("No automatic posting",prompt);self.assertIn("fresh session",prompt);self.assertIn("Standalone notes.",prompt)
+    def test_update_handoff(self):
+        s=self.stage(); out=self.base/"out"; b.build(s,out)
+        p=(out/"PASTE-INTO-RECIPIENT.md").read_text()
+        for phrase in ("prior verified import receipt","Skip identical","preserve local edits","merge or hold conflicts","No implicit deletion","No automatic posting"):
+            self.assertIn(phrase,p)
     def test_unreviewed(self):
         with self.assertRaises(ValueError):b.build(self.stage(reviewed=False),self.base/"out")
     def test_duplicate(self):
